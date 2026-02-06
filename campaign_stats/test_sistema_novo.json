@@ -1,0 +1,16 @@
+{
+  "campaign_id": "test_sistema_novo",
+  "campaign_name": "Teste Sistema Newsletter",
+  "created_at": "2026-02-06T09:06:06.888107",
+  "emails": [
+    {
+      "email": "henricoide43@gmail.com",
+      "email_id": "2d50e0688164",
+      "name": "Teste",
+      "sent_at": "2026-02-06T09:06:06.888120",
+      "status": "sent",
+      "opened": false,
+      "clicked": false
+    }
+  ]
+}

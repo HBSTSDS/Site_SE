@@ -1,0 +1,137 @@
+.guarantee-page {
+  padding-top: 80px;
+}
+
+.guarantee-hero {
+  background-color: #f8f9fa;
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.guarantee-hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.guarantee-hero p {
+  font-size: 1.2rem;
+  color: #666;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.guarantee-content {
+  padding: 60px 0;
+  background-color: #fff;
+}
+
+.guarantee-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.guarantee-intro {
+  margin-bottom: 50px;
+  padding-bottom: 30px;
+  border-bottom: 2px solid #eee;
+}
+
+.guarantee-intro p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #444;
+}
+
+.guarantee-section {
+  margin-bottom: 50px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #eee;
+}
+
+.guarantee-section:last-of-type {
+  border-bottom: none;
+}
+
+.guarantee-section h2 {
+  font-size: 1.8rem;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.guarantee-section h3 {
+  font-size: 1.3rem;
+  color: #333;
+  margin-top: 25px;
+  margin-bottom: 15px;
+}
+
+.guarantee-section p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.guarantee-section ul {
+  margin: 20px 0;
+  padding-left: 30px;
+}
+
+.guarantee-section ul li {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 12px;
+}
+
+.guarantee-section a {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.guarantee-section a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.guarantee-footer {
+  text-align: center;
+  padding: 40px 0 20px;
+  margin-top: 40px;
+  border-top: 2px solid #eee;
+}
+
+.guarantee-footer p {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .guarantee-hero h1 {
+    font-size: 2rem;
+  }
+
+  .guarantee-hero p {
+    font-size: 1rem;
+  }
+
+  .guarantee-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .guarantee-section h3 {
+    font-size: 1.2rem;
+  }
+
+  .guarantee-section p,
+  .guarantee-section ul li,
+  .guarantee-intro p {
+    font-size: 1rem;
+  }
+}

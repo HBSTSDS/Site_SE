@@ -1,0 +1,201 @@
+.reseller-page {
+  padding-top: 80px;
+}
+
+.reseller-hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/hero-bg.jpg') center/cover;
+  background-color: #111;
+  color: white;
+  padding: 120px 0;
+  text-align: center;
+}
+
+.reseller-hero h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.reseller-hero p {
+  font-size: 1.5rem;
+  opacity: 0.9;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.reseller-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.reseller-benefits {
+  padding: 100px 0;
+  background-color: white;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.benefit-item {
+  text-align: center;
+  padding: 30px;
+}
+
+.benefit-icon {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+
+.benefit-item h3 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.benefit-item p {
+  color: #666;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.reseller-how-it-works {
+  background-color: #f9f9f9;
+  padding: 100px 0;
+}
+
+.how-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.how-content h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+}
+
+.steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.step-card {
+  display: flex;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  align-items: center;
+  gap: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.step-number {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #eee;
+  font-family: serif;
+}
+
+.step-text h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.step-text p {
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.reseller-cta {
+  padding: 100px 0;
+}
+
+.cta-box {
+  background-color: #111;
+  color: white;
+  padding: 80px 40px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.cta-box h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.cta-box p {
+  font-size: 1.3rem;
+  margin-bottom: 40px;
+  opacity: 0.8;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.btn-primary {
+  padding: 15px 40px;
+  background-color: white;
+  color: #111;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 4px;
+}
+
+.btn-secondary-outline {
+  padding: 15px 40px;
+  border: 2px solid white;
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary-outline:hover {
+  background-color: var(--color-accent);
+  color: white;
+  border-color: var(--color-accent);
+}
+
+@media (max-width: 992px) {
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .reseller-hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .cta-buttons {
+    flex-direction: column;
+  }
+  
+  .step-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+}

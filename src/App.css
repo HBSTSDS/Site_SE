@@ -1,0 +1,29 @@
+/* App Styles */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+}
+
+/* Featured Section Heading */
+.section-heading {
+  text-align: center;
+  padding: var(--spacing-xxl) var(--spacing-md) var(--spacing-lg);
+}
+
+.section-title {
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: var(--spacing-xs);
+}
+
+.section-subtitle {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}

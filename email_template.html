@@ -1,0 +1,322 @@
+<!DOCTYPE html
+    PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>CarnaParque</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style type="text/css">
+        body {
+            margin: 0;
+            padding: 0;
+            min-width: 100% !important;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: #f7b731;
+        }
+
+        img {
+            height: auto;
+            display: block;
+            border: 0;
+            max-width: 100%;
+        }
+
+        .content {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            padding: 10px 20px;
+        }
+
+        .section {
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .footer {
+            padding: 30px 20px;
+            text-align: center;
+            background-color: #333333;
+            color: #ffffff;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #32373c;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-top: 10px;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: #ffffff;
+        }
+
+        .text {
+            color: #555555;
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            margin: 0;
+            color: #333333;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        h2 {
+            margin: 0 0 10px;
+            color: #333333;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .event-card {
+            background-color: #ffffff;
+            border: 1px solid #eeeeee;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        /* Grid system for events */
+        .two-col {
+            text-align: center;
+            font-size: 0;
+        }
+
+        .two-col .column {
+            width: 100%;
+            max-width: 280px;
+            display: inline-block;
+            vertical-align: top;
+            margin: 0 5px 20px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .content {
+                width: 100% !important;
+                border-radius: 0;
+            }
+
+            .two-col .column {
+                max-width: 100%;
+                margin: 0 0 20px;
+                display: block;
+            }
+
+            .mobile-pad {
+                padding: 20px !important;
+            }
+        }
+    </style>
+</head>
+
+<body style="margin: 0; padding: 0; background-color: #f7b731;">
+
+    <div style="background-color: #f7b731; padding: 20px 0;">
+        <table role="presentation" class="content" cellpadding="0" cellspacing="0" border="0" width="100%"
+            align="center">
+
+            <!-- Top Bar with Instagram Right Aligned -->
+            <tr>
+                <td class="header" align="right" style="padding: 15px 20px; background-color: #ffffff;">
+                    <a href="https://www.instagram.com/carnaparque/" target="_blank"
+                        style="text-decoration: none; display: inline-block; vertical-align: middle;">
+                        <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram" width="24"
+                            height="24" style="display: block;" />
+                    </a>
+                </td>
+            </tr>
+
+            <!-- Main Banner / Hero (Logo is here) -->
+            <tr>
+                <td class="section" align="center" style="padding: 0 20px 30px; border-bottom: 1px solid #f0f0f0;">
+                    <a href="https://carnaparque.com.br" target="_blank">
+                        <img src="https://ascsconsultores.com.br/img/logo_hero.png" alt="CarnaParque" width="350"
+                            style="display: block; margin: 0 auto 20px; max-width: 100%;" />
+                    </a>
+                    <h2 style="color: #333; font-size: 22px; text-transform: uppercase; letter-spacing: 1px;">5 Dias. 5
+                        Experiências. 1 Só Lugar.</h2>
+                    <p class="text" style="max-width: 480px; margin: 0 auto 20px;">
+                        <strong>Olá, {{nome}}!</strong><br><br>
+                        O Carnaval que você sempre quis: a energia da rua com o conforto do Parque Bar. São 5 noites de
+                        ritmos variados em um ambiente planejado pra quem quer viver o máximo da festa.
+                    </p>
+                    <a href="https://carnaparque.com.br/#EVENTOS" target="_blank" class="btn">Garanta seu ingresso!</a>
+                </td>
+            </tr>
+
+            <!-- Events Intro -->
+            <tr>
+                <td class="section" align="center" style="padding: 30px 20px 10px; background-color: #fafafa;">
+                    <h2 style="font-size: 24px;">EVENTOS</h2>
+                    <p style="color: #cf2e2e; font-weight: bold; margin-top: 0; font-size: 16px;">Não perca essa
+                        oportunidade!!</p>
+                </td>
+            </tr>
+
+            <!-- Events Grid (2 Columns) -->
+            <tr>
+                <td align="center" style="padding: 0 10px 30px; background-color: #fafafa;">
+                    <div class="two-col">
+                        <!-- Event 1 -->
+                        <div class="column">
+                            <div class="event-card">
+                                <img src="https://ascsconsultores.com.br/img/event_filhos_puc.jpeg" alt="Filhos da PUC"
+                                    width="100%" style="display: block; width: 100%; height: auto;" />
+                                <div style="padding: 15px;">
+                                    <h3 style="margin: 0 0 10px; font-size: 16px; color: #333;">Ensaio Bloco Filhos da
+                                        PUC</h3>
+                                    <p style="font-size: 13px; color: #666; margin-bottom: 15px;">13/02 - O maior bloco
+                                        universitário do Rio!</p>
+                                    <a href="https://zig.tickets/eventos/carnaparque-ensaio-bloco-filho-da-puc-13fev?cupom=AGNOVA"
+                                        class="btn" target="_blank"
+                                        style="padding: 8px 16px; font-size: 12px; display: block;">Comprar</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Event 2 -->
+                        <div class="column">
+                            <div class="event-card">
+                                <img src="https://ascsconsultores.com.br/img/event_saidera.jpeg" alt="Saidêra"
+                                    width="100%" style="display: block; width: 100%; height: auto;" />
+                                <div style="padding: 15px;">
+                                    <h3 style="margin: 0 0 10px; font-size: 16px; color: #333;">Saidêra</h3>
+                                    <p style="font-size: 13px; color: #666; margin-bottom: 15px;">14/02 - Dizem que a
+                                        saidêra nunca é a última!</p>
+                                    <a href="https://zig.tickets/eventos/carnaparque-saidera-14fev?cupom=AGNOVA"
+                                        class="btn" target="_blank"
+                                        style="padding: 8px 16px; font-size: 12px; display: block;">Comprar</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="two-col">
+                        <!-- Event 3 -->
+                        <div class="column">
+                            <div class="event-card">
+                                <img src="https://ascsconsultores.com.br/img/event_nosso_domingo.jpeg"
+                                    alt="Nosso Domingo" width="100%"
+                                    style="display: block; width: 100%; height: auto;" />
+                                <div style="padding: 15px;">
+                                    <h3 style="margin: 0 0 10px; font-size: 16px; color: #333;">Nosso Domingo</h3>
+                                    <p style="font-size: 13px; color: #666; margin-bottom: 15px;">15/02 - Todo domingo é
+                                        nosso!</p>
+                                    <a href="https://zig.tickets/eventos/carnaparque-nosso-domingo-15fev?cupom=AGNOVA"
+                                        class="btn" target="_blank"
+                                        style="padding: 8px 16px; font-size: 12px; display: block;">Comprar</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Event 4 -->
+                        <div class="column">
+                            <div class="event-card">
+                                <img src="https://ascsconsultores.com.br/img/event_dimarola.jpeg" alt="DiMarola"
+                                    width="100%" style="display: block; width: 100%; height: auto;" />
+                                <div style="padding: 15px;">
+                                    <h3 style="margin: 0 0 10px; font-size: 16px; color: #333;">DiMarola | Open Bar</h3>
+                                    <p style="font-size: 13px; color: #666; margin-bottom: 15px;">16/02 - Open Bar
+                                        Premium!</p>
+                                    <a href="https://zig.tickets/eventos/carnaparque-dimarola-openbar-premium-16feev?cupom=AGNOVA"
+                                        class="btn" target="_blank"
+                                        style="padding: 8px 16px; font-size: 12px; display: block;">Comprar</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="two-col">
+                        <!-- Event 5 -->
+                        <div class="column">
+                            <div class="event-card">
+                                <img src="https://ascsconsultores.com.br/img/event_casa_marimbondo.jpeg"
+                                    alt="Casa de Marimbondo" width="100%"
+                                    style="display: block; width: 100%; height: auto;" />
+                                <div style="padding: 15px;">
+                                    <h3 style="margin: 0 0 10px; font-size: 16px; color: #333;">Casa de Marimbondo</h3>
+                                    <p style="font-size: 13px; color: #666; margin-bottom: 15px;">17/02 - Samba dentro
+                                        do Parque!</p>
+                                    <a href="https://zig.tickets/eventos/carnaparque-samba-do-parque-convida-casa-de-marimbondo-17fev?cupom=AGNOVA"
+                                        class="btn" target="_blank"
+                                        style="padding: 8px 16px; font-size: 12px; display: block;">Comprar</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </td>
+            </tr>
+
+            <!-- About Section -->
+            <tr>
+                <td class="section" align="center" style="padding: 40px 30px; background-color: #ffffff;">
+                    <img src="https://ascsconsultores.com.br/img/logo_icon.png" alt="" width="120"
+                        style="display: block; margin: 0 auto 20px;" />
+                    <h2 style="font-size: 20px;">Porque o CarnaParque?</h2>
+                    <p class="text" style="font-size: 14px;">
+                        Escolher o CarnaParque é optar por um Carnaval que junta o melhor do popular com a organização
+                        que você merece. Tudo acontece no Parque Bar, na Lagoa.
+                    </p>
+                </td>
+            </tr>
+
+            <!-- WhatsApp Contact Section -->
+            <tr>
+                <td align="center" style="padding: 20px 30px 40px; background-color: #ffffff;">
+                    <div style="border-top: 1px solid #eeeeee; width: 100%; margin-bottom: 30px;"></div>
+                    <p style="color: #333; font-weight: bold; margin-bottom: 15px; font-size: 20px;">Condições Especiais
+                        para Aniversariantes! 🎂</p>
+                    <p style="color: #555; margin-bottom: 25px; font-size: 15px;">Quer saber mais ou tirar qualquer
+                        dúvida? <br>É só nos chamar no WhatsApp:</p>
+                    <a href="https://wa.me/5521975929216" class="btn btn-whatsapp" target="_blank"
+                        style="display: inline-flex; align-items: center; justify-content: center; text-decoration: none; padding: 14px 32px; background-color: #25D366; color: #ffffff; border-radius: 50px; font-weight: bold; font-size: 16px;">
+                        <img src="https://ascsconsultores.com.br/img/whatsapp_logo.png" alt="WhatsApp" width="22"
+                            height="22"
+                            style="display: inline-block; margin-right: 10px; filter: brightness(0) invert(1);" />
+                        Fale Conosco
+                    </a>
+                </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+                <td class="footer" align="center" style="padding: 30px 20px;">
+                    <a href="https://carnaparque.com.br" target="_blank">
+                        <img src="https://ascsconsultores.com.br/img/logo_footer.png" alt="CarnaParque" width="80"
+                            style="display: block; margin: 0 auto 20px; opacity: 0.8;" />
+                    </a>
+                    <p style="font-size: 12px; color: #888888; margin: 0 0 10px;">
+                        &copy; 2026 CarnaParque.
+                    </p>
+                    <p style="font-size: 11px; color: #aaaaaa; margin: 0;">
+                        Caso não queira mais receber nossos e-mails,
+                        <a href="{{unsubscribe_url}}" target="_blank"
+                            style="color: #aaaaaa; text-decoration: underline;">clique aqui para sair da lista</a>.
+                    </p>
+                </td>
+            </tr>
+
+        </table>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,306 @@
+/* Account Page */
+.account-page {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--spacing-md);
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.account-container {
+  width: 100%;
+  max-width: 400px;
+  padding: var(--spacing-xl) 0;
+  transition: max-width 0.3s ease;
+}
+
+/* Expand container for registration */
+.account-container:has(.role-selector) {
+  max-width: 600px;
+}
+
+.account-title {
+  font-size: 1.5rem;
+  font-weight: var(--font-weight-light);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+/* Role Selector */
+.role-selector {
+  display: flex;
+  background-color: #f5f5f5;
+  padding: 4px;
+  border-radius: 4px;
+  margin-bottom: var(--spacing-md);
+}
+
+.role-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  color: #888;
+}
+
+.role-btn.active {
+  background-color: white;
+  color: #111;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Form Row */
+.form-row {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+/* Account Form */
+.account-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.account-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.account-form label {
+  font-size: 0.75rem;
+  font-weight: var(--font-weight-medium);
+  color: var(--color-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.account-form input, 
+.account-form select {
+  padding: var(--spacing-sm);
+  border: 1px solid var(--color-border);
+  font-family: inherit;
+  font-size: 0.9rem;
+  transition: border-color var(--transition-fast);
+  background-color: white;
+}
+
+.account-form input:focus,
+.account-form select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.account-form input.input-error,
+.account-form select.input-error {
+  border-color: #ff5252;
+  background-color: #fff8f8;
+}
+
+.error-text {
+  font-size: 0.7rem;
+  color: #ff5252;
+  margin-top: 4px;
+}
+
+/* Seções do Formulário (Lojistas) */
+.form-section {
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background: #fafafa;
+}
+
+.form-section-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.optional-label::after {
+  content: " (opcional)";
+  font-size: 0.75rem;
+  color: #999;
+  font-weight: normal;
+}
+
+/* Profile Section */
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #fdfdfd;
+  border: 1px solid #eee;
+}
+
+.profile-avatar {
+  width: 60px;
+  height: 60px;
+  background-color: #111;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.profile-details h2 {
+  margin-bottom: 5px;
+  font-size: 1.3rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 2px;
+  text-transform: uppercase;
+  margin-top: 8px;
+}
+
+.badge-wholesale {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+.badge-customer {
+  background-color: #f5f5f5;
+  color: #666;
+}
+
+.profile-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profile-link {
+  display: block;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #111;
+  color: #111;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.profile-link:hover {
+  background-color: #111;
+  color: white;
+}
+
+.logout-button {
+  padding: 15px;
+  background: none;
+  border: 1px solid #eee;
+  color: #999;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.logout-button:hover {
+  border-color: #ff5252;
+  color: #ff5252;
+}
+
+/* Account Toggle */
+.account-toggle {
+  text-align: center;
+  margin-top: var(--spacing-lg);
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid var(--color-border);
+}
+
+.account-toggle p {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.toggle-button {
+  color: var(--color-primary);
+  font-weight: var(--font-weight-medium);
+  margin-left: var(--spacing-xs);
+  text-decoration: underline;
+}
+
+.toggle-button:hover {
+  opacity: 0.7;
+}
+
+.account-form .submit-button {
+  padding: var(--spacing-md);
+  background-color: #ffffff;
+  color: #111111;
+  border: 1px solid #111111;
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-medium);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  margin-top: var(--spacing-sm);
+}
+
+.account-form .submit-button:hover {
+  background-color: var(--color-accent);
+  color: #ffffff;
+  border-color: var(--color-accent);
+}
+
+/* Account Benefits */
+.account-benefits {
+  margin-top: var(--spacing-xl);
+  padding: var(--spacing-lg);
+  background-color: var(--color-light);
+  text-align: center;
+}
+
+.account-benefits h3 {
+  font-size: 0.75rem;
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--spacing-md);
+}
+
+.account-benefits ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.account-benefits li {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.account-benefits li::before {
+  content: '✓';
+  margin-right: var(--spacing-xs);
+  color: #2e7d32;
+}

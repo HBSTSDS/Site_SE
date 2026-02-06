@@ -1,0 +1,151 @@
+.warranty-page {
+  padding-top: 80px;
+}
+
+.warranty-hero {
+  background-color: #f8f9fa;
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.warranty-hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.warranty-hero p {
+  font-size: 1.2rem;
+  color: #666;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.warranty-content {
+  padding: 60px 0;
+  background-color: #fff;
+}
+
+.warranty-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.warranty-section {
+  margin-bottom: 50px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #eee;
+}
+
+.warranty-section:last-of-type {
+  border-bottom: none;
+}
+
+.warranty-section h2 {
+  font-size: 1.8rem;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.warranty-section h3 {
+  font-size: 1.3rem;
+  color: #333;
+  margin-top: 25px;
+  margin-bottom: 15px;
+}
+
+.warranty-section p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.warranty-section ul,
+.warranty-section ol {
+  margin: 20px 0;
+  padding-left: 30px;
+}
+
+.warranty-section ul li,
+.warranty-section ol li {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 12px;
+}
+
+.warranty-section ol li {
+  margin-bottom: 20px;
+}
+
+.importante {
+  background-color: #fff3cd;
+  border-left: 4px solid #ffc107;
+  padding: 15px 20px;
+  margin: 20px 0;
+  border-radius: 4px;
+}
+
+.contact-section {
+  background-color: #fafafa;
+  padding: 30px;
+  border-radius: 8px;
+  border: none;
+}
+
+.contact-section a {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-section a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.office-hours {
+  font-style: italic;
+  color: #666;
+  margin-top: 15px;
+}
+
+.warranty-footer {
+  text-align: center;
+  padding: 40px 0 20px;
+  margin-top: 40px;
+  border-top: 2px solid #eee;
+}
+
+.warranty-footer p {
+  font-size: 1.2rem;
+  color: var(--color-primary);
+}
+
+@media (max-width: 768px) {
+  .warranty-hero h1 {
+    font-size: 2rem;
+  }
+
+  .warranty-hero p {
+    font-size: 1rem;
+  }
+
+  .warranty-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .warranty-section h3 {
+    font-size: 1.2rem;
+  }
+
+  .warranty-section p,
+  .warranty-section ul li,
+  .warranty-section ol li {
+    font-size: 1rem;
+  }
+}

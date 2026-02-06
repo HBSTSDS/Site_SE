@@ -1,0 +1,35 @@
+id,titulo,sku,valor,visivel,preco[fixo][preco_anterior],preco[fixo][preco_atual],preco[fixo][preco_custo],preco[fixo][alternativo],preco[fixo][l],preco[fixo][a],preco[fixo][c],preco[fixo][peso]
+1,"CRIATIVO Boné para Montar  - Nascer do Dia no Cristo",BONCRIS001,fix,5,0,30,16.3,0,19,0,28,0.05
+2,"CRIATIVO Boné para Montar - Noite no Cristo",BONCRIS002,fix,5,0,30,0,0,19,0,28,0.05
+3,"Criativo Boné para Montar - Cristo nas Nuvens",BONCRIS003,fix,5,0,30,0,0,19,0,28,0.05
+4,"CRIATIVO Boné para Montar - Todo Branco",BONCRIS004,fix,5,0,30,0,0,19,0,28,0.05
+5,"CRIATIVo Boné para Montar - Cristo em Fotos",BONCRIS005,fix,5,0,30,0,0,19,0,28,0.05
+6,"CRIATIVO Boné para Montar - Infantil",BONCRIS006,fix,5,0,30,0,0,19,0,28,0.05
+7,"Lindo Jogo Americano - Borboletas",JOGCRIS001,fix,"3,4",0,35,19.51,0,0,0,0,
+8,"Lindo Jogo Americano - Asa Delta",JOGCRIS002,fix,"3,4",0,35,19.51,0,0,0,0,
+9,"Criativo Copo Eco - Modelo Marchetaria",COPCRIS001,fix,"3,4",0,29,15.96,0,0,0,0,
+10,"Lindo Jogo Americano Cristo Redentor - Madeira Clara",JOGCRIS003,fix,"3,4",0,35,19.51,0,0,0,0,
+11,"Lindo Jogo Americano - Madeira Escura",JOGCRIS004,fix,"3,4",0,35,19.51,0,0,0,0,
+12,"Lindo Jogo Americano  - Para as Crianças",JOGCRIS005,fix,"3,4",0,35,19.51,0,0,0,0,
+14,"CRIATIVO Copo Eco - Modelo Infantil",COPCRIS004,fix,"3,4",0,29,15.96,0,0,0,0,
+15,"CRIATIVO Copo Eco - Asa Delta",COPCRIS003,fix,"3,4",0,29,15.96,0,0,0,0,
+16,"Criativo Copo Eco - Borboletas",COPCRIS002,fix,"3,4",0,29,15.96,0,0,0,0,
+19,"Bolsa Design Exclusivo - Marchetaria",BOLCRIS002,fix,"3,4",0,75,41.49,0,7,7,52,0.04
+20,"Bolsa Design Exclusivo - Verde",BOLCRIS001,fix,"3,4",0,75,41.49,0,0,45,50,0.05
+21,"Bolsa com Design Exclusivo - Laranja",BOLCRIS005,fix,"3,4",0,75,41.49,0,7,7,52,0.04
+22,"Poster com borda espelhada - Redentor - para montar",POSCRIS008,fix,"3,4",0,79,31.35,0,2,37,25,0.05
+23,"POSTER COM BORDA ESPELHADA - AZUL - PARA MONTAR",POSCRIS007,fix,"3,4",0,79,31.35,0,2,37,25,0.05
+24,"Poster com Borda Espelhada - Nuvem Rosa - Para montar",POSCRIS006,fix,"3,4",0,116,64.21,0,2,37,25,0.05
+25,"Poster com Borda Espelhada - Vinho - Para Montar*",POSCRIS005,fix,"0,1,2,3,4",0,79,31.35,0,2,37,25,0.05
+26,"Poster COM BORDA ESPELHADA - Vista do Cristo - para Montar",POSCRIS004,fix,"3,4",0,79,31.35,0,2,37,25,0.05
+27,"Poster com Borda Espelhada - Jardim Botânico - Para Montar*",POSCRIS003,fix,"3,4",0,116,64.21,0,2,37,25,0.05
+28,"Bolsa Design Exclusivo - Tietê - São Paulo",BOLTIET001,fix,"3,4",0,68,37.68,0,0,45,50,0.05
+30,"Especial - Bolsa Telada - Design Exclusivo - I LOVE RIO",BOLRIO002,fix,"3,4",0,72,40.21,0,0,45,50,0.05
+31,"Bolsa  - Design Exclusivo - Pescadores e Canoas - Búzios",BOLBUZI002,fix,5,0,66,34.54,0,1,7,52,0.04
+32,"Bolsa  - Design Exclusivo - Pescadores - Búzios",BOLBUZI001,fix,5,0,66,36.54,0,0,45,50,0.05
+33,"Bolsa Design Exclusivo - Borboleta",BOLCRIS004,fix,"3,4",0,75,41.49,0,7,7,52,0.04
+34,"Bolsa Design Exclusivo - Asa Delta",BOLCRIS003,fix,"3,4",0,75,41.49,0,7,7,52,0.04
+35,"Poster com Borda Espelhada - Botafogo - Para Montar*",POSCRIS002,fix,"3,4",0,116,64.21,0,2,25,37,0.1
+36,"Poster com Borda Espelhada - Cabeça Cristo - Para Montar*",POSCRIS001,fix,"3,4",0,79,31.35,0,2,25,37,0.1
+37,"Especial - Bolsa Telada - Design Exclusivo - I LOVE RIO",BOLRIO001,fix,"3,4",0,72,40.21,0,0,45,50,0.005
+40,"Poster COM BORDA ESPELHADA - Vista do Cristo 2 - para Montar",1CEBF9A4,fix,"3,4",0,70,30,0,0,0,0,

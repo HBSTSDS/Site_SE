@@ -5,8 +5,8 @@ import { useUserType } from '../../context/UserTypeContext';
 import { productsAPI } from '../../services/api';
 import './ProductGrid.css';
 
-const ProductGrid = ({ collection = null, productType = null, featured = false, limit = null }) => {
-  const [products, setProducts] = useState([]);
+const ProductGrid = ({ collection = null, productType = null, featured = false, limit = null }: any) => {
+  const [products, setProducts] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
   const { addItem } = useCart();
   const { getPrice, isWholesale } = useUserType();
@@ -25,8 +25,8 @@ const ProductGrid = ({ collection = null, productType = null, featured = false, 
     const fetchProducts = async () => {
       try {
         setLoading(true);
-        const params = {};
-        
+        const params: any = {};
+
         if (collection) params.collection = collection;
         if (productType) params.type = productType;
         if (featured) params.featured = 'true';
@@ -96,7 +96,7 @@ const ProductGrid = ({ collection = null, productType = null, featured = false, 
         {products.map((product) => {
           const price = getPrice(product);
           const retailPrice = product.priceRetail || product.price;
-          
+
           return (
             <article key={product.id} className="product-card">
               <Link to={`/produto/${product.id}`} className="product-link">
@@ -111,14 +111,14 @@ const ProductGrid = ({ collection = null, productType = null, featured = false, 
                     ];
                     const imgIndex = (parseInt(product.id) || 0) % sampleImages.length;
                     return (
-                      <img 
-                        src={sampleImages[imgIndex]} 
-                        alt={product.name} 
+                      <img
+                        src={sampleImages[imgIndex]}
+                        alt={product.name}
                         className="product-image"
-                        onLoad={(e) => {
+                        onLoad={(e: any) => {
                           e.target.style.opacity = '1';
                         }}
-                        onError={(e) => {
+                        onError={(e: any) => {
                           e.target.style.display = 'none';
                         }}
                         style={{ opacity: 0, transition: 'opacity 0.3s' }}
@@ -132,7 +132,7 @@ const ProductGrid = ({ collection = null, productType = null, featured = false, 
                   {isWholesale && (
                     <span className="product-wholesale-badge">Atacado</span>
                   )}
-                  <button 
+                  <button
                     className="quick-add-button"
                     onClick={(e) => handleQuickAdd(e, product)}
                     aria-label="Adicionar ao carrinho"

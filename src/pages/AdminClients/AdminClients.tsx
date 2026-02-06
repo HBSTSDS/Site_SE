@@ -22,16 +22,16 @@ const AdminClients = () => {
   const loadClients = () => {
     // Carregar usuários do localStorage
     const storedUsers = JSON.parse(localStorage.getItem('souvenir_users_db') || '[]');
-    
+
     // Filtrar apenas usuários (não admin)
     const users = storedUsers.filter(u => u.username !== 'ADM13');
-    
+
     setClients(users);
-    
+
     // Calcular estatísticas
     const today = new Date();
     const currentMonth = today.getMonth() + 1;
-    
+
     setStats({
       total: users.length,
       retail: users.filter(u => u.role === 'customer').length,
@@ -63,7 +63,7 @@ const AdminClients = () => {
   const handleExport = (exportFilter) => {
     const filteredClients = exportFilter === 'all' ? clients : getFilteredClients();
     const usersParam = encodeURIComponent(JSON.stringify(filteredClients));
-    
+
     // Download CSV via API
     window.open(`http://localhost:3001/api/admin/export/clients?filter=${exportFilter}&users=${usersParam}`, '_blank');
   };
@@ -76,7 +76,7 @@ const AdminClients = () => {
         <div className="header-top">
           <button className="btn-back" onClick={() => navigate(-1)}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-              <path d="M19 12H5M12 19l-7-7 7-7"/>
+              <path d="M19 12H5M12 19l-7-7 7-7" />
             </svg>
             Voltar
           </button>
@@ -106,26 +106,26 @@ const AdminClients = () => {
 
       <div className="actions-bar">
         <div className="filter-buttons">
-          <button 
-            className={filter === 'all' ? 'active' : ''} 
+          <button
+            className={filter === 'all' ? 'active' : ''}
             onClick={() => setFilter('all')}
           >
             Todos ({clients.length})
           </button>
-          <button 
-            className={filter === 'retail' ? 'active' : ''} 
+          <button
+            className={filter === 'retail' ? 'active' : ''}
             onClick={() => setFilter('retail')}
           >
             Varejo ({stats.retail})
           </button>
-          <button 
-            className={filter === 'wholesale' ? 'active' : ''} 
+          <button
+            className={filter === 'wholesale' ? 'active' : ''}
             onClick={() => setFilter('wholesale')}
           >
             Lojistas ({stats.wholesale})
           </button>
-          <button 
-            className={filter === 'birthdays' ? 'active' : ''} 
+          <button
+            className={filter === 'birthdays' ? 'active' : ''}
             onClick={() => setFilter('birthdays')}
           >
             Aniversariantes ({stats.birthdays})
@@ -157,7 +157,7 @@ const AdminClients = () => {
           <tbody>
             {filteredClients.length === 0 ? (
               <tr>
-                <td colSpan="6" className="empty-state">
+                <td colSpan={6} className="empty-state">
                   Nenhum cliente encontrado
                 </td>
               </tr>

@@ -21,10 +21,10 @@ const AccountPage = () => {
     city: '',
     state: '',
     birthdate: '',
-    
+
     // Para clientes individuais
     name: '',
-    
+
     // Para lojistas
     fantasyName: '',      // Nome Fantasia (obrigatório se lojista)
     companyName: '',      // Razão Social (obrigatório se lojista)
@@ -37,12 +37,12 @@ const AccountPage = () => {
   });
 
   // Estados para validação visual
-  const [errors, setErrors] = useState({});
-  const [touched, setTouched] = useState({});
+  const [errors, setErrors] = useState<any>({});
+  const [touched, setTouched] = useState<any>({});
 
   // Estados para API do IBGE
-  const [ufs, setUfs] = useState([]);
-  const [cities, setCities] = useState([]);
+  const [ufs, setUfs] = useState<any[]>([]);
+  const [cities, setCities] = useState<any[]>([]);
   const [loadingCities, setLoadingCities] = useState(false);
 
   // Carregar UFs do IBGE
@@ -104,10 +104,10 @@ const AccountPage = () => {
     let error = null;
 
     if (!value && name !== 'username') { // Username pode ser opcional se for login, mas aqui tratamos geral
-       // Ajuste fino: campos obrigatórios apenas no cadastro
-       if (!isLogin) {
-         error = 'Campo obrigatório';
-       }
+      // Ajuste fino: campos obrigatórios apenas no cadastro
+      if (!isLogin) {
+        error = 'Campo obrigatório';
+      }
     }
 
     if (name === 'username' && value) {
@@ -201,7 +201,7 @@ const AccountPage = () => {
   const handleBlur = (e) => {
     const { name, value } = e.target;
     setTouched(prev => ({ ...prev, [name]: true }));
-    
+
     // Não valida username/senha no login via onBlur visualmente para não ficar vermelho antes de tentar
     if (isLogin && (name === 'username' || name === 'password')) return;
 
@@ -217,11 +217,11 @@ const AccountPage = () => {
     setError(null);
 
     // Validação completa antes do envio
-    const newErrors = {};
+    const newErrors: any = {};
     let hasError = false;
 
     // Valida campos relevantes ao contexto (Login ou Cadastro)
-    const fieldsToValidate = isLogin 
+    const fieldsToValidate = isLogin
       ? ['username', 'password']
       : userRole === 'wholesale'
         ? ['fantasyName', 'companyName', 'birthdate', 'username', 'email', 'phone', 'document', 'city', 'state', 'password', 'confirmPassword']
@@ -230,10 +230,10 @@ const AccountPage = () => {
     fieldsToValidate.forEach(field => {
       const error = validateField(field, formData[field]);
       if (field === 'confirmPassword' && !isLogin) {
-         if (formData.password !== formData.confirmPassword) {
-           newErrors.confirmPassword = 'As senhas não coincidem';
-           hasError = true;
-         }
+        if (formData.password !== formData.confirmPassword) {
+          newErrors.confirmPassword = 'As senhas não coincidem';
+          hasError = true;
+        }
       } else if (error) {
         newErrors[field] = error;
         hasError = true;
@@ -332,11 +332,11 @@ const AccountPage = () => {
 
           <form className="account-form" onSubmit={handleSubmit}>
             {error && <div className="error-message">{error}</div>}
-            
+
             {!isLogin && (
               <div className="role-selector">
-                <button 
-                  type="button" 
+                <button
+                  type="button"
                   className={`role-btn ${userRole === 'customer' ? 'active' : ''}`}
                   onClick={() => {
                     setUserRole('customer');
@@ -346,8 +346,8 @@ const AccountPage = () => {
                 >
                   Cliente (CPF)
                 </button>
-                <button 
-                  type="button" 
+                <button
+                  type="button"
                   className={`role-btn ${userRole === 'wholesale' ? 'active' : ''}`}
                   onClick={() => {
                     setUserRole('wholesale');
@@ -384,7 +384,7 @@ const AccountPage = () => {
             {!isLogin && userRole === 'wholesale' && (
               <div className="form-section">
                 <div className="form-section-title">📋 Dados da Empresa</div>
-                
+
                 <div className="form-group">
                   <label htmlFor="fantasyName">Nome Fantasia</label>
                   <input
@@ -510,7 +510,7 @@ const AccountPage = () => {
                 {userRole === 'wholesale' && (
                   <div className="form-section">
                     <div className="form-section-title">📍 Endereço da Loja (Opcional)</div>
-                    
+
                     <div className="form-row">
                       <div className="form-group" style={{ flex: 3 }}>
                         <label htmlFor="address" className="optional-label">Rua/Avenida</label>
@@ -557,7 +557,7 @@ const AccountPage = () => {
                 {userRole === 'wholesale' && (
                   <div className="form-section">
                     <div className="form-section-title">📞 Contato Adicional (Opcional)</div>
-                    
+
                     <div className="form-group">
                       <label htmlFor="phone2" className="optional-label">Telefone 2 / WhatsApp Business</label>
                       <input
@@ -623,7 +623,7 @@ const AccountPage = () => {
                     </select>
                     {errors.state && <span className="error-text">{errors.state}</span>}
                   </div>
-                  
+
                   <div className="form-group" style={{ flex: 2 }}>
                     <label htmlFor="city">Cidade</label>
                     <select
@@ -697,7 +697,7 @@ const AccountPage = () => {
           <div className="account-toggle">
             <p>
               {isLogin ? 'Não tem uma conta?' : 'Já tem uma conta?'}
-              <button 
+              <button
                 type="button"
                 className="toggle-button"
                 onClick={() => {

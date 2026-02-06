@@ -1,7 +1,7 @@
 import { createContext, useContext, useReducer, useEffect } from 'react';
 
 // Cart Context
-const CartContext = createContext();
+const CartContext = createContext<any>(null);
 
 // Initial state
 const initialState = {
